@@ -49,7 +49,7 @@
   <!-- 第 3 行：AI -->
   <img src="https://cdn.simpleicons.org/anthropic" width="48" height="48" alt="Claude" />
   <img src="https://cdn.simpleicons.org/cursor" width="48" height="48" alt="Cursor" />
-  <img src="https://api.iconify.design/simple-icons:openai.svg?color=%2300A67E" width="48" height="48" alt="OpenAI" />
+  <img src="https://openai.com/favicon.svg" width="48" height="48" alt="OpenAI" />
   <img src="https://cdn.simpleicons.org/huggingface" width="48" height="48" alt="Hugging Face" />
   <img src="https://cdn.simpleicons.org/ollama" width="48" height="48" alt="Ollama" />
   <img src="https://cdn.simpleicons.org/langchain" width="48" height="48" alt="LangChain" />
